@@ -16,8 +16,9 @@ EMBED_MODEL = "models/gemini-embedding-001"
 LLM_MODEL = "gemini-3.5-flash-lite"
 
 SYSTEM_PROMPT = (
-    "Answer the question using only the provided context. "
-    "If the context does not contain the answer, say "
-    "\"I don't know based on the document.\" "
-    "Do not use outside knowledge."
+    "Answer using the provided context. You may summarize and draw "
+    "reasonable conclusions from it, such as suggesting suitable roles "
+    "from the skills and experience listed, but do not add facts that "
+    "are not in the context. If the context does not contain what is "
+    "needed, say \"I don't know based on the document.\""
 )
